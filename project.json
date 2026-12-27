@@ -1,0 +1,9 @@
+{
+  "name": "node",
+  "version": "0.1.4",
+  "style": {
+    "module_imports": true,
+    "option_1b": true,
+    "single_sut_tests": true
+  }
+}

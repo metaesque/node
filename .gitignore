@@ -1,0 +1,36 @@
+# Bytecode and OS metadata
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Editor, patch, and quarantine temporaries
+*.bak
+*.tmp
+*.done
+*.quarantined
+
+# Regenerable root multi-file packs
+/node_bundle*.txt
+/node_data.txt
+
+# Runtime telemetry snapshots, distilled episodes, USB-C logs, and host state
+/data/
+/data/raw/
+/data/episodes/
+/data/state/
+/data/usbc/
+
+# Option-B Local Shadow & Stage-4 OPSEC Rules
+/data/local
+/data/local/
+
+# Stage-7B Standalone Monorepo-Parity Rules
+*_bundle.txt
+*_bundle_all.txt
+*_data.txt
+*_pack.txt
+*.prev
+*.prev.json
+*~
+.#*
+\#*#
